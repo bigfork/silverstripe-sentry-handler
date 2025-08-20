@@ -10,10 +10,10 @@
     }
   ],
   "require": {
-    "php": "^8.0",
-    "sentry/sdk": "^3",
-    "sentry/sentry": "^3.4",
-    "silverstripe/framework": "^5"
+    "php": "^8",
+    "sentry/sdk": "^4",
+    "sentry/sentry": "^4",
+    "silverstripe/framework": "^6"
   },
   "autoload": {
     "psr-4": {
